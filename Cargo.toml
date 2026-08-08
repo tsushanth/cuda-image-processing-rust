@@ -1,0 +1,9 @@
+[package]
+name = "rust_cuda_sobel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cudarc = { version = "0.12", features = ["cuda-12040", "driver", "nvrtc"] }
+image = "0.25"
+anyhow = "1"
